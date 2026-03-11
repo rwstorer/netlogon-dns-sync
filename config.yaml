@@ -1,0 +1,9 @@
+solidserver:
+  url: "https://solidserver.example.com"
+  username: "apiuser"
+  password: "apipass"
+  dns_view: "Internal"
+
+domain:
+  root_zone: "example.com"
+  msdcs_zone: "_msdcs.example.com"

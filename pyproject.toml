@@ -1,0 +1,9 @@
+[project]
+name = "netlogon-dns-sync"
+version = "0.1.0"
+description = "Reconcile netlogon.dns with EfficientIP SOLIDserver"
+requires-python = ">=3.10"
+
+[project.dependencies]
+requests = "*"
+pyyaml = "*"
